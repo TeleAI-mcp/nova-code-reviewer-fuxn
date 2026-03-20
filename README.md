@@ -1,2 +1,3 @@
-# nova-code-reviewer-fuxn
-Automated issue comment bot repository
+# Nova Code Reviewer Fuxn
+
+Automated issue comment bot repository.
